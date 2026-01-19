@@ -15,8 +15,8 @@ const luan = {
     localizacao: "Brasil 🇧🇷",
     objetivo: "Primeiro estágio em desenvolvimento",
     paixoes: ["Front-end", "UI/UX Design", "Tecnologia"],
-    experiencia: ["C++", "JavaScript", "HTML5", "CSS3"],
-     aprendendo: ["Java", "React", "Node.js", "TypeScript"],
+    experiencia: ["Java", "C++", "JavaScript", "HTML5", "CSS3"],
+     aprendendo: ["React", "Node.js", "TypeScript"],
     hobbies: ["Design gráfico", "Fotografia", "Coding"]
 };
 ```
